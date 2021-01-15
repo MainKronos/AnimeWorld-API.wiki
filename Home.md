@@ -4,7 +4,7 @@
 Welcome to the AnimeWorld-API wiki!
 
 ## Funzioni
-* def find(_animeName_)
+* **def** find(_animeName_)
 
 ## Classi
 * **class** Anime
