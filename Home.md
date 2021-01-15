@@ -4,11 +4,11 @@
 Welcome to the AnimeWorld-API wiki!
 
 ## Funzioni
-* [**def** find(_animeName_)](../Funzioni#def-findanimename)
+* **def** [find](../Funzioni#def-find)
 
 ## Classi
-* **class** Anime
-* **class** Episodio
+* **class** [Anime](../Classi#class-anime)
+* **class** [Episodio](../Classi#class-episodio)
 ### Servers
 * **class** Server
 * * **class** AnimeWorld_Server(_Server_)
@@ -16,5 +16,5 @@ Welcome to the AnimeWorld-API wiki!
 * * **class** YouTube(_Server_)
 * * **class** Streamtape(_Server_)
 ### Exceptions
-* **class** ServerNotSupported(_Exception_)
-* **class** AnimeNotAvailable(_Exception_)
+* **class** [ServerNotSupported(_Exception_)](../Exceptions#class-servernotsupportedexception)
+* **class** [AnimeNotAvailable(_Exception_)](../Exceptions#class-animenotavailableexception)
