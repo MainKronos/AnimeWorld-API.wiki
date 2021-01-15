@@ -1,5 +1,5 @@
 # AnimeWorld-API
-![AnimeWorld](../blob/master/documentation/img/AWGIFLOGO2.gif)
+![AnimeWorld](/MainKronos/AnimeWorld-API/blob/master/documentation/img/AWGIFLOGO2.gif)
 
 Welcome to the AnimeWorld-API wiki!
 
