@@ -1,9 +1,10 @@
 ## def find
-### find(_animeName_)
+`find(animeName)`
 
 **Parameters**
-* **animeName** ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome dell'anime da ricercare nel sito AnimeWorld
-#### Raises
+> **animeName** ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome dell'anime da ricercare nel sito AnimeWorld
+
+**Raises**
 > None
 
 **Return**
