@@ -53,13 +53,15 @@
 
 * ### `getEpisodes()`
 **Raises**
-> [AnimeNotAvailable](../Exceptions#class-animenotavailable) – Se l'anime esiste ma gli episodi non sono ancora usciti.
+> [AnimeNotAvailable](../Exceptions#class-animenotavailableexception) – Se l'anime esiste ma gli episodi non sono ancora usciti.
 
 **Return**
 > La lista degli episodi dell'anime.
 
 **Return type**
 > List[ [Episodio](#class-episodio) ]
+
+***
 
 # **class** Episodio
 
@@ -86,7 +88,7 @@ _Scarica l'episodio nella stessa cartella in cui è eseguito il codice._
 > **title**  ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome del file che verrà scaricato (prima di scaricare il file il `title` verrà prima sanitizzato con [`sanitize()`]())
 
 **Raises**
-> [ServerNotSupported](../Exceptions#class-servernotsupported) – Se l'episodio non esiste in nessun server supportato dalla libreria.
+> [ServerNotSupported](../Exceptions#class-servernotsupportedexception) – Se l'episodio non esiste in nessun server supportato dalla libreria.
 
 **Return**
 > Ritorna True se l'episodio è stato scaricato altrimenti False.
