@@ -99,4 +99,4 @@ _Se non viene passato un titolo il `title` sarà: `{numbero dell'episodio} - {no
 > Ritorna True se l'episodio è stato scaricato altrimenti False.
 
 **Return type**
-> List[ [bool](https://docs.python.org/3/library/functions.html#bool) ]
+> [bool](https://docs.python.org/3/library/functions.html#bool)
