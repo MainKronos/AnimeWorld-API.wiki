@@ -1,18 +1,26 @@
 # **class** Anime
+
+| [**Attributes**](#attributes) | [**Methods**](#methods) |
+| :---: | :---: |
+| [`link`](#link) | [`getTrama()`](#gettrama) |
+| [`html`](#html) | [`getInfo()`](#getinfo) |
+| | [`getName()`](#getname) |
+| | [`getEpisodes()`](#getrpisodes) |
+
 `Anime(link)`
 
 **Parameters**
 * **link** ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Link della pagina dell'anime.
 
 ## Attributes
-* ### `link`
+### `link`
 **Returns**
 > Il link passato durante la creazione dell'istanza Anime.
 
 **Return type**
 > [str](https://docs.python.org/3/library/stdtypes.html#str)
 
-* ### `html`
+### `html`
 **Return**
 > La pagina di AnimeWorld dell'anime.
 
@@ -20,38 +28,28 @@
 > [bytes](https://docs.python.org/3/library/stdtypes.html#bytes)
 
 ## Methods
-* ### `getServer()`
-**Raises**
-> [AnimeNotAvailable]() – Se l'anime esiste ma gli episodi non sono ancora usciti.
-
+### `getTrama()`
 **Return**
-> Lista di ID dei server in cui vengono ospitati gli episodi.
-
-**Return type**
-> List[ [int](https://docs.python.org/3/library/functions.html#int) ]
-
-* ### `getTrama()`
-**Return**
-> La trame dell'anime.
+> La trama dell'anime.
 
 **Return type**
 > [str](https://docs.python.org/3/library/stdtypes.html#str)
 
-* ### `getInfo()`
+### `getInfo()`
 **Return**
 > Un dizionario contenente le informazoni dell'anime.
 
 **Return type**
 > [dict](https://docs.python.org/3/library/stdtypes.html#dict)
 
-* ### `getName()`
+### `getName()`
 **Return**
 > Il nome dell'anime.
 
 **Return type**
 > [str](https://docs.python.org/3/library/stdtypes.html#str)
 
-* ### `getEpisodes()`
+### `getEpisodes()`
 **Raises**
 > [AnimeNotAvailable](../Exceptions#class-animenotavailableexception) – Se l'anime esiste ma gli episodi non sono ancora usciti.
 
@@ -65,15 +63,20 @@
 
 # **class** Episodio
 
+| [**Attributes**](#attributes-1) | [**Methods**](#methods-1) |
+| :---: | :---: |
+| [`number`](#number) | [`download()`](#downloadtitlenone) |
+| [`links`](#links) |
+
 ## Attributes
-* ### `number`
+### `number`
 **Returns**
 > Il numero dell'episodio così com'è scritto sulla pagina di AnimeWorld.
 
 **Return type**
 > [str](https://docs.python.org/3/library/stdtypes.html#str)
 
-* ### `links`
+### `links`
 **Returns**
 > La lista di tutti i server in cui è ospitato l'episodio.
 
@@ -81,8 +84,10 @@
 > List[ [Server]() ]
 
 ## Methods
-* ### `download(title='Episodio')`
+### `download(title=None)`
 _Scarica l'episodio nella stessa cartella in cui è eseguito il codice._
+
+_Se non viene passato un titolo il `title` sarà: `{numbero dell'episodio} - {nome del server}`_
 
 **Parameters**
 > **title**  ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome del file che verrà scaricato (prima di scaricare il file il `title` verrà prima sanitizzato con [`sanitize()`]())
