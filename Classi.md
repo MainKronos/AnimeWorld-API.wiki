@@ -10,7 +10,7 @@
 `Anime(link)`
 
 **Parameters**
-* **link** ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Link della pagina dell'anime.
+* **link** ( [`str`](https://docs.python.org/3/library/stdtypes.html#str) ) – Link della pagina dell'anime.
 
 ## Attributes
 ### `link`
@@ -92,7 +92,7 @@
 * _**Prima** di scaricare il file il `title` viene prima sanitizzato con la funzione [`sanitize()`]()._
 
 **Parameters**
-> **title**  ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome del file che verrà scaricato.
+> **title**  ( [`str`](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome del file che verrà scaricato.
 
 **Raises**
 > [`ServerNotSupported`](../Exceptions#class-servernotsupportedexception) – Se l'episodio non esiste in nessun server supportato dalla libreria.
