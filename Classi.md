@@ -1,104 +1,73 @@
+
 # **class** Anime
 
-| [**Attributes**](#attributes) | [**Methods**](#methods) |
-| :---: | :---: |
-| [`link`](#link) | [`getTrama()`](#gettrama) |
-| [`html`](#html) | [`getInfo()`](#getinfo) |
-| | [`getName()`](#getname) |
-| | [`getEpisodes()`](#getrpisodes) |
+**Attributes:**
 
-`Anime(link)`
+- `link`: Link dell'anime.
+- `html`: Pagina web di Animeworld dell'anime.
 
-**Parameters**
-* **link** ( [`str`](https://docs.python.org/3/library/stdtypes.html#str) ) – Link della pagina dell'anime.
+**Methods:**
 
-## Attributes
-### `link`
-**Returns**
-> Il **link** passato durante la creazione dell'istanza **Anime**.
+- [`getName`](./getname): Ottiene il nome dell'anime.
+- `getTrama`: Ottiene la trama dell'anime.
+- `getInfo`: Ottiene le informazioni dell'anime.
+- `getEpisodes`: Ottiene tutti gli episodi dell'anime.
 
-**Return type**
-> [`str`](https://docs.python.org/3/library/stdtypes.html#str)
+<hr>
 
-### `html`
-**Return**
-> La **pagina** di AnimeWorld dell'anime.
+### getName
 
-**Return type**
-> [`bytes`](https://docs.python.org/3/library/stdtypes.html#bytes)
+Ottiene il nome dell'anime.
+```python
+def getName() -> str:
+```
+```python
+return str # nome dell'anime
+```
 
-## Methods
-### `getTrama()`
-**Return**
-> La **trama** dell'anime.
+### getTrama
+Ottiene la trama dell'anime.
 
-**Return type**
-> [`str`](https://docs.python.org/3/library/stdtypes.html#str)
+```python
+def getTrama() -> str:
+```
+```python
+return str # trama dell'anime
+```
 
-### `getInfo()`
-**Return**
-> Un **dizionario** contenente le **informazoni** dell'anime.
+### getInfo
+Ottiene le informazioni dell'anime.
 
-**Return type**
-> [`dict`](https://docs.python.org/3/library/stdtypes.html#dict)
+```python
+def getInfo() -> Dict[str, str]:
+```
+```python
+return {
+ 'Categoria': str,
+ 'Audio': str,
+ 'Data di Uscita': str,
+ 'Stagione': str,
+ 'Studio': str,
+ 'Genere': List[str],
+ 'Voto': str,
+ 'Durata': str,
+ 'Episodi': str,
+ 'Stato': str,
+ 'Visualizzazioni': str
+}
+```
 
-### `getName()`
-**Return**
-> Il **nome** dell'anime.
+### getEpisodes
+Ottiene tutti gli episodi dell'anime.
 
-**Return type**
-> [`str`](https://docs.python.org/3/library/stdtypes.html#str)
-
-### `getEpisodes()`
-**Raises**
-> [`AnimeNotAvailable`](../Exceptions#class-animenotavailableexception) – Se l'anime esiste ma gli episodi non sono ancora usciti.
-
-**Return**
-> La **lista** degli **episodi** dell'anime.
-
-**Return type**
-> List[ [`Episodio`](#class-episodio) ]
-
-***
+```python
+def getEpisodes() -> List[Episodio]
+```
+```python
+return [
+  Episodio, # Classe Episodio
+  ...
+]
+```
 
 # **class** Episodio
-
-| [**Attributes**](#attributes-1) | [**Methods**](#methods-1) |
-| :---: | :---: |
-| [`number`](#number) | [`download()`](#downloadtitlenone) |
-| [`links`](#links) |
-
-## Attributes
-### `number`
-**Returns**
-> Il **numero** dell'episodio **così com'è scritto** sulla pagina di AnimeWorld.
-
-**Return type**
-> [`str`](https://docs.python.org/3/library/stdtypes.html#str)
-
-### `links`
-**Returns**
-> La **lista** di tutti i **server** in cui è ospitato l'episodio.
-
-**Return type**
-> List[ [`Server`]() ]
-
-## Methods
-### `download(title=None)`
-
-**:warning: WARNING :warning:**
-* _Scarica l'episodio nella **stessa** cartella in cui è eseguito il codice._
-* _Se **NON** viene passato un titolo, il `title` sarà: `{numbero dell'episodio} - {nome del server}`._
-* _**Prima** di scaricare il file il `title` viene prima sanitizzato con la funzione [`sanitize()`]()._
-
-**Parameters**
-> **title**  ( [`str`](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome del file che verrà scaricato.
-
-**Raises**
-> [`ServerNotSupported`](../Exceptions#class-servernotsupportedexception) – Se l'episodio non esiste in nessun server supportato dalla libreria.
-
-**Return**
-> Ritorna `True` se l'episodio è stato scaricato altrimenti `False`.
-
-**Return type**
-> [`bool`](https://docs.python.org/3/library/functions.html#bool)
