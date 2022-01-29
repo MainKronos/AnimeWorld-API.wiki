@@ -1,14 +1,12 @@
-## def find
-`find(animeName)`
-
-**Parameters**
-> **animeName** ( [str](https://docs.python.org/3/library/stdtypes.html#str) ) – Nome dell'anime da ricercare nel sito AnimeWorld
-
-**Raises**
-> None
-
-**Return**
-> Un dizionario contentente per chiave il nome dell'anime e per valore il link della pagina di animeworld
-
-**Return type**
-> [dict](https://docs.python.org/3/library/stdtypes.html#dict)
+## def find:
+Utilizza le API interne ad Animeworld per ricercare un anime.
+```python
+def find(keyword: str) -> Optional[Dict]
+```
+- `keyword`: Il nome dell'anime o una porzione di esso.
+```python
+return {
+ name: str, # Nome dell'anime trovato
+ link: str # Link dell'anime trovato
+}
+```
