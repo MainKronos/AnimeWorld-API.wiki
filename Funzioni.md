@@ -1,4 +1,4 @@
-## find:
+# def find
 Utilizza le API interne ad Animeworld per ricercare un anime.
 ```python
 def find(keyword: str) -> Optional[Dict]
