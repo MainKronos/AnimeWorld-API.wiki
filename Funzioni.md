@@ -6,7 +6,7 @@ def find(keyword: str) -> Optional[Dict]
 - `keyword`: Il nome dell'anime o una porzione di esso.
 ```python
 return {
- name: str, # Nome dell'anime trovato
- link: str # Link dell'anime trovato
+  name: str, # Nome dell'anime trovato
+  link: str # Link dell'anime trovato
 }
 ```
