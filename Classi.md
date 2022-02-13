@@ -90,10 +90,10 @@ Scarica l'episodio dal primo server della lista links.
 - `folder`: Posizione in cui verrà spostato il file scaricato.
 
 ```python
-def  download(title: Optional[str]=None, folder: str='') -> bool
+def  download(title: Optional[str]=None, folder: str='') -> Optional[str]
 ```
 ```python
-return bool # File scaricato
+return str # File scaricato
 ```
 
 # **class** Server
@@ -119,8 +119,8 @@ Scarica l'episodio dal primo server della lista links.
 - `folder`: Posizione in cui verrà spostato il file scaricato.
 
 ```python
-def  download(title: Optional[str]=None, folder: str='') -> bool
+def  download(title: Optional[str]=None, folder: str='') -> Optional[str]
 ```
 ```python
-return bool # File scaricato
+return str # File scaricato
 ```
