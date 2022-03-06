@@ -118,9 +118,10 @@ Scarica l'episodio dal primo server della lista links.
 
 - `title`: Nome con cui verrà nominato il file scaricato.
 - `folder`: Posizione in cui verrà spostato il file scaricato.
+- `show_progress`: Mostra la barra di avanzamento.
 
 ```python
-def  download(title: Optional[str]=None, folder: str='') -> Optional[str]
+def  download(title: Optional[str]=None, folder: str='', show_progress: bool=True) -> Optional[str]
 ```
 ```python
 return str # File scaricato
