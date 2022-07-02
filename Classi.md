@@ -78,13 +78,13 @@ return [
 
 **Methods:**
 
-- [`download`](#download): Scarica l'episodio dal primo server della lista links.
+- [`download`](#download): Scarica l'episodio dal primo server funzionante della lista links.
 
 <hr>
 
 ### download
 
-Scarica l'episodio dal primo server della lista links.
+Scarica l'episodio dal primo server funzionante della lista links.
 
 - `title`: Nome con cui verrà nominato il file scaricato.
 - `folder`: Posizione in cui verrà spostato il file scaricato.
