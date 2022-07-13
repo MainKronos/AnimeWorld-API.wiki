@@ -79,6 +79,7 @@ return [
 **Methods:**
 
 - [`download`](#download): Scarica l'episodio dal primo server funzionante della lista links.
+- [`fileInfo`](#fileinfo): Recupera le informazione del file dell'episodio.
 
 <hr>
 
@@ -105,6 +106,24 @@ def download(self, title: Optional[str]=None, folder: str='', hook: Callable[[Di
 return str # File scaricato
 ```
 
+### fileInfo
+
+Recupera le informazioni del file dell'episodio.
+
+```python
+def fileInfo(self) -> Dict[str,str]:
+```
+```python
+return {
+  "content_type": str, # Tipo del file, es. video/mp4
+  "total_bytes": int, # Byte totali del file
+  "last_modified": datetime, # Data e ora dell'ultimo aggiornamento effettuato all'episodio sul server
+  "server_name": str, # Nome del server
+  "server_id": int, # ID del server
+  "url": str # url dell'episodio
+} 
+```
+
 # **class** Server
 
 **Attributes:**
@@ -116,7 +135,8 @@ return str # File scaricato
 
 **Methods:**
 
-- [`download`](#download): Scarica l'episodio.
+- [`download`](#download-1): Scarica l'episodio.
+- [`fileInfo`](#fileinfo-1): Recupera le informazione del file dell'episodio.
 
 <hr>
 
@@ -141,4 +161,22 @@ def download(self, title: Optional[str]=None, folder: str='', hook: Callable[[Di
 ```
 ```python
 return str # File scaricato
+```
+
+### fileInfo
+
+Recupera le informazioni del file dell'episodio.
+
+```python
+def fileInfo(self) -> Dict[str,str]:
+```
+```python
+return {
+  "content_type": str, # Tipo del file, es. video/mp4
+  "total_bytes": int, # Byte totali del file
+  "last_modified": datetime, # Data e ora dell'ultimo aggiornamento effettuato all'episodio sul server
+  "server_name": str, # Nome del server
+  "server_id": int, # ID del server
+  "url": str # url dell'episodio
+} 
 ```
