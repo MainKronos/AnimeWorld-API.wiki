@@ -96,11 +96,13 @@ Scarica l'episodio dal primo server funzionante della lista links.
   - `speed`: Velocità di download (byte/s)
   - `elapsed`: Tempo trascorso dall'inizio del download.
   - `eta`: Tempo stimato rimanente per fine del download.
-  - `status`: 'downloading' | 'finished'
+  - `status`: 'downloading' | 'finished' | 'aborted'
   - `filename`: Nome del file in download.
+- `opt`: Lista per delle opzioni aggiuntive.
+  - `'abort'`: Ferma forzatamente il download.
 
 ```python
-def download(self, title: Optional[str]=None, folder: str='', hook: Callable[[Dict], None] = lambda *args:None) -> Optional[str]:
+def download(self, title: Optional[str]=None, folder: str='', *, hook: Callable[[Dict], None]=lambda *args:None, opt: List[str]=[]) -> Optional[str]:
 ```
 ```python
 return str # File scaricato
@@ -136,7 +138,7 @@ return {
 **Methods:**
 
 - [`download`](#download-1): Scarica l'episodio.
-- [`fileInfo`](#fileinfo-1): Recupera le informazione del file dell'episodio.
+- [`fileInfo`](#fileinfo-1): Recupera le informazioni del file dell'episodio.
 
 <hr>
 
@@ -153,11 +155,13 @@ Scarica l'episodio dal primo server della lista links.
   - `speed`: Velocità di download (byte/s)
   - `elapsed`: Tempo trascorso dall'inizio del download.
   - `eta`: Tempo stimato rimanente per fine del download.
-  - `status`: 'downloading' | 'finished'
+  - `status`: 'downloading' | 'finished' | 'aborted'
   - `filename`: Nome del file in download.
+- `opt`: Lista per delle opzioni aggiuntive.
+  - `'abort'`: Ferma forzatamente il download.
 
 ```python
-def download(self, title: Optional[str]=None, folder: str='', hook: Callable[[Dict], None] = lambda *args:None) -> Optional[str]:
+def download(self, title: Optional[str]=None, folder: str='', *, hook: Callable[[Dict], None]=lambda *args:None, opt: List[str]=[]) -> Optional[str]:
 ```
 ```python
 return str # File scaricato
