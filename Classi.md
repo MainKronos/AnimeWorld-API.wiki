@@ -139,6 +139,7 @@ return {
 
 - [`download`](#download-1): Scarica l'episodio.
 - [`fileInfo`](#fileinfo-1): Recupera le informazioni del file dell'episodio.
+- [`fileLink`](#filelink): Recupera il link diretto per il download del file dell'episodio.
 
 <hr>
 
@@ -183,4 +184,15 @@ return {
   "server_id": int, # ID del server
   "url": str # url dell'episodio
 } 
+```
+
+### fileLink
+
+Recupera il link diretto per il download del file dell'episodio.
+
+```python
+def fileLink(self) -> str:
+```
+```python
+return str # Link del file
 ```
