@@ -1,20 +1,14 @@
+<p  style="margin: 0 0 10px">
+  <img height="308" src="https://github.com/MainKronos/AnimeWorld-API/blob/master/docs/static/img/AnimeWorld-API.png" alt='AnimeWorld-API'>
+</p>
 
 
-# AnimeWorld-API
-![AnimeWorld](/MainKronos/AnimeWorld-API/blob/master/documentation/img/AWGIFLOGO2.gif)
-
-Welcome to the AnimeWorld-API wiki!
-
-## Funzioni
-- **def** [find](./Funzioni#def-find)
-
-## Classi
-- **class** [Anime](./Classi#class-anime)
-- **class** [Episodio](./Classi#class-episodio)
-- **class** [Server](./Classi#class-server)
-
-### Exceptions
-- **class** [ServerNotSupported(_Exception_)](./Exceptions#class-servernotsupportedexception)
-- **class** [AnimeNotAvailable(_Exception_)](./Exceptions#class-animenotavailableexception)
-- **class** [Error404(_Exception_)](./Exceptions#class-error404)
-- **class** [DeprecatedLibrary(_Exception_)](./Exceptions#class-deprecatedlibrary)
+> La documentazione completa è disponibile qui: [Documentazione](https://mainkronos.github.io/AnimeWorld-API/)
+>
+> Per una panoramica di tutte le nozioni di base, vai alla sezione [QuickStart](https://mainkronos.github.io/AnimeWorld-API/usage/quickstart.md)
+> 
+> Per argomenti più avanzati, vedere la sezione [Advanced Usage](https://mainkronos.github.io/AnimeWorld-API/usage/advanced.md)
+> 
+> La sezione [API Reference](https://mainkronos.github.io/AnimeWorld-API/api-reference/developer-interface.md) fornisce un riferimento API completo.
+> 
+> Se vuoi contribuire al progetto, vai alla sezione [Contributing](https://mainkronos.github.io/AnimeWorld-API/community/contributing.md)
