@@ -1,14 +1,13 @@
-<p  style="margin: 0 0 10px">
+<p style="margin: 0 0 10px">
   <img height="308" src="https://github.com/MainKronos/AnimeWorld-API/blob/master/docs/static/img/AnimeWorld-API.png" alt='AnimeWorld-API'>
 </p>
 
-
-> La documentazione completa è disponibile qui: [Documentazione](https://mainkronos.github.io/AnimeWorld-API/)
+> The complete documentation is available here: [Documentation](https://mainkronos.github.io/AnimeWorld-API/)
 >
-> Per una panoramica di tutte le nozioni di base, vai alla sezione [QuickStart](https://mainkronos.github.io/AnimeWorld-API/usage/quickstart)
+> For an overview of all the basic concepts, visit the [QuickStart](https://mainkronos.github.io/AnimeWorld-API/usage/quickstart) section.
 > 
-> Per argomenti più avanzati, vedere la sezione [Advanced Usage](https://mainkronos.github.io/AnimeWorld-API/usage/advanced)
+> For more advanced topics, see the [Advanced Usage](https://mainkronos.github.io/AnimeWorld-API/usage/advanced) section.
 > 
-> La sezione [API Reference](https://mainkronos.github.io/AnimeWorld-API/api-reference/developer-interface.md) fornisce un riferimento API completo.
+> The [API Reference](https://mainkronos.github.io/AnimeWorld-API/api-reference/developer-interface) section provides a comprehensive API reference.
 > 
-> Se vuoi contribuire al progetto, vai alla sezione [Contributing](https://mainkronos.github.io/AnimeWorld-API/community/contributing)
+> If you want to contribute to the project, go to the [Contributing](https://mainkronos.github.io/AnimeWorld-API/community/contributing) section.
